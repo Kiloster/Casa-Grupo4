@@ -1,4 +1,4 @@
 Sala: Vacía
 Cocina: Nevera
 Habitación: Vacía
-Jardín: Vacío
+Jardín: duende, macetas, podadora, perro, rueda
