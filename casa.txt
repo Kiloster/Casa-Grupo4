@@ -1,4 +1,4 @@
 Sala: Vacía
-Cocina: Nevera
+Cocina: Nevera, banco, cuchillo, aceite
 Habitación: Vacía
 Jardín: Vacío
