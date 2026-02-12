@@ -1,4 +1,4 @@
-Sala: Vacía
+Sala: tele, muebles, mesa, espejo, marcador, tapete
 Cocina: Nevera
 Habitación: Vacía
 Jardín: Vacío
